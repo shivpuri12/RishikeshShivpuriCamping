@@ -1379,6 +1379,402 @@
   </a>
 </div>
 
+
+<section id="payment-section">
+
+    <style>
+        #payment-section {
+            width: 100%;
+            padding: 35px 15px;
+            font-family: inherit;
+            color: #263b36;
+            background: #f5f8f7;
+        }
+
+        #payment-section * {
+            box-sizing: border-box;
+        }
+
+        #payment-section .pay-wrap {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        /* HEADING */
+        #payment-section .pay-heading {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        #payment-section .pay-heading h2 {
+            font-size: 27px;
+            font-weight: 750;
+            margin: 0 0 8px;
+            color: #203c35;
+        }
+
+        #payment-section .pay-heading p {
+            color: #71817b;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        /* COMMON CARD */
+        #payment-section .pay-card {
+            background: #fff;
+            border: 1px solid #e8eeeb;
+            border-radius: 18px;
+            padding: 22px;
+            margin-bottom: 15px;
+            box-shadow: 0 5px 20px rgba(30, 65, 53, .045);
+        }
+
+        /* QR CODE */
+        #payment-section .pay-qr-card {
+            text-align: center;
+            padding: 27px 20px;
+        }
+
+        #payment-section .pay-label {
+            display: block;
+            color: #71817b;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: .7px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        #payment-section .pay-qr-card h3 {
+            font-size: 19px;
+            font-weight: 750;
+            margin: 0 0 6px;
+            color: #203c35;
+        }
+
+        #payment-section .pay-qr-card p {
+            font-size: 13px;
+            color: #788780;
+            margin: 0 0 18px;
+        }
+
+        #payment-section .pay-qr-box {
+            display: inline-flex;
+            padding: 12px;
+            background: #fff;
+            border: 1px solid #e5ebe8;
+            border-radius: 16px;
+        }
+
+        #payment-section .pay-qr-box img {
+            display: block;
+            width: 210px;
+            height: 210px;
+            object-fit: contain;
+        }
+
+        #payment-section .pay-scan-note {
+            margin-top: 15px;
+            font-size: 13px;
+            color: #16866e;
+            font-weight: 650;
+        }
+
+        /* INFORMATION GRID */
+        #payment-section .pay-info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        #payment-section .pay-info-card {
+            background: #fff;
+            border: 1px solid #e8eeeb;
+            border-radius: 16px;
+            padding: 19px;
+            min-width: 0;
+            box-shadow: 0 5px 20px rgba(30, 65, 53, .035);
+        }
+
+        #payment-section .pay-info-top {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        #payment-section .pay-icon {
+            width: 39px;
+            height: 39px;
+            flex-shrink: 0;
+            border-radius: 12px;
+            background: #eaf6f2;
+            color: #16866e;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 19px;
+        }
+
+        #payment-section .pay-info-top h4 {
+            margin: 0;
+            font-size: 15px;
+            font-weight: 750;
+            color: #263b36;
+        }
+
+        #payment-section .pay-value {
+            font-size: 16px;
+            font-weight: 750;
+            color: #203c35;
+            overflow-wrap: anywhere;
+            line-height: 1.5;
+        }
+
+        #payment-section .pay-subvalue {
+            font-size: 12px;
+            color: #87938e;
+            margin-top: 5px;
+        }
+
+        /* BANK DETAILS */
+        #payment-section .pay-bank-details {
+            display: grid;
+            gap: 12px;
+        }
+
+        #payment-section .pay-bank-row {
+            border-bottom: 1px solid #edf1ef;
+            padding-bottom: 10px;
+        }
+
+        #payment-section .pay-bank-row:last-child {
+            border: 0;
+            padding-bottom: 0;
+        }
+
+        #payment-section .pay-bank-row small {
+            display: block;
+            color: #87938e;
+            font-size: 11px;
+            margin-bottom: 4px;
+        }
+
+        #payment-section .pay-bank-row strong {
+            font-size: 14px;
+            color: #263b36;
+            overflow-wrap: anywhere;
+        }
+
+        /* CONTACT */
+        #payment-section .pay-contact {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        #payment-section .pay-contact-number {
+            font-size: 18px;
+            font-weight: 750;
+            color: #203c35;
+            overflow-wrap: anywhere;
+        }
+
+        #payment-section .pay-contact-link {
+            display: inline-block;
+            background: #16866e;
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        #payment-section .pay-contact-link:hover {
+            background: #116d59;
+            color: #fff;
+        }
+
+        /* PAYMENT NOTE */
+        #payment-section .pay-note {
+            background: #edf7f3;
+            border: 1px solid #dcefe7;
+            border-radius: 14px;
+            padding: 15px;
+            margin-top: 15px;
+            font-size: 12px;
+            line-height: 1.7;
+            color: #526e63;
+        }
+
+        #payment-section .pay-note strong {
+            color: #16866e;
+        }
+
+        /* MOBILE */
+        @media(max-width: 600px) {
+            #payment-section {
+                padding: 25px 12px;
+            }
+
+            #payment-section .pay-heading h2 {
+                font-size: 23px;
+            }
+
+            #payment-section .pay-info-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            #payment-section .pay-card {
+                padding: 19px 15px;
+                border-radius: 15px;
+            }
+
+            #payment-section .pay-qr-box img {
+                width: 190px;
+                height: 190px;
+            }
+
+            #payment-section .pay-info-card {
+                padding: 17px;
+            }
+
+            #payment-section .pay-contact {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+        }
+    </style>
+
+    <div class="pay-wrap">
+
+        <!-- HEADING -->
+        <div class="pay-heading">
+            <h2>Payment Details</h2>
+            <p>Choose any of the following methods to make your payment.</p>
+        </div>
+
+        <!-- QR CODE -->
+        <div class="pay-card pay-qr-card">
+
+            <span class="pay-label">Quick & Easy Payment</span>
+
+            <h3>Scan & Pay</h3>
+
+            <p>Scan this QR code using any UPI payment app.</p>
+
+            <div class="pay-qr-box">
+                <img src="images/payment-qr.png"
+                     alt="Payment QR Code">
+            </div>
+
+            <div class="pay-scan-note">
+                ✓ Supports UPI Payments
+            </div>
+
+        </div>
+
+        <!-- UPI & BANK DETAILS -->
+        <div class="pay-info-grid">
+
+            <!-- UPI -->
+            <div class="pay-info-card">
+
+                <div class="pay-info-top">
+                    <div class="pay-icon">₹</div>
+                    <h4>UPI Payment</h4>
+                </div>
+
+                <span class="pay-label">UPI ID</span>
+
+                <div class="pay-value">
+                    YOUR-UPI-ID@BANK
+                </div>
+
+                <div class="pay-subvalue">
+                    Pay using Google Pay, PhonePe or Paytm.
+                </div>
+
+            </div>
+
+            <!-- BANK -->
+            <div class="pay-info-card">
+
+                <div class="pay-info-top">
+                    <div class="pay-icon">🏦</div>
+                    <h4>Bank Transfer</h4>
+                </div>
+
+                <div class="pay-bank-details">
+
+                    <div class="pay-bank-row">
+                        <small>Account Holder Name</small>
+                        <strong>YOUR ACCOUNT NAME</strong>
+                    </div>
+
+                    <div class="pay-bank-row">
+                        <small>Account Number</small>
+                        <strong>XXXXXXXXXXXX</strong>
+                    </div>
+
+                    <div class="pay-bank-row">
+                        <small>IFSC Code</small>
+                        <strong>XXXXXXXXXXX</strong>
+                    </div>
+
+                    <div class="pay-bank-row">
+                        <small>Bank Name</small>
+                        <strong>YOUR BANK NAME</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CONTACT -->
+        <div class="pay-card">
+
+            <div class="pay-contact">
+
+                <div>
+                    <span class="pay-label">Payment Assistance</span>
+
+                    <div class="pay-contact-number">
+                        +91 XXXXXXXXXX
+                    </div>
+
+                    <div class="pay-subvalue">
+                        Contact us if you need help with your payment.
+                    </div>
+                </div>
+
+                <a href="tel:+91XXXXXXXXXX" class="pay-contact-link">
+                    Call Us
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- PAYMENT NOTE -->
+        <div class="pay-note">
+            <strong>Important:</strong>
+            Please verify the account details before making a payment.
+            After completing the transaction, share your payment screenshot
+            with our team for confirmation.
+        </div>
+
+    </div>
+
+</section>
+
+
 <!-- === Footer section === -->
 <footer class="site-footer">
   <div class="container">
